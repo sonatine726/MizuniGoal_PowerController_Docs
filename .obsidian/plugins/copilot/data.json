@@ -318,7 +318,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": null,
-  "lastShownStartupVersion": "4.0.19",
+  "lastShownStartupVersion": "4.1.0",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -433,72 +433,6 @@
     {
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
       "info": {
-        "id": "google/gemini-2.5-computer-use-preview-10-2025",
-        "displayName": "Google/Gemini 2.5 Computer Use Preview 10-2025",
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 128000,
-          "output": 64000
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2025-10-07",
-        "cost": {
-          "input": 1.25,
-          "output": 10
-        }
-      },
-      "configuredModelId": "9fe5526a-10d2-436b-82f9-1d4f781059e7",
-      "configuredAt": 1789379021883
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "google/gemini-2.5-flash",
-        "displayName": "Google/Gemini 2.5 Flash",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "audio",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2025-06-17"
-      },
-      "configuredModelId": "1ace55f5-562e-44ce-8871-a2d8a6c62976",
-      "configuredAt": 1789379021885
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "google/gemini-2.5-flash-preview-tts",
-        "displayName": "Google/Gemini 2.5 Flash Preview TTS"
-      },
-      "configuredModelId": "9c4c647e-963f-4bc5-9ee3-f4b4d152909e",
-      "configuredAt": 1789379021885
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
         "id": "google/gemini-2.5-flash-lite",
         "displayName": "Google/Gemini 2.5 Flash-Lite",
         "modalities": {
@@ -522,43 +456,6 @@
         "releaseDate": "2025-06-17"
       },
       "configuredModelId": "4948ddaa-7fd5-47de-bce5-07900859ff6a",
-      "configuredAt": 1789379021885
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "google/gemini-2.5-pro",
-        "displayName": "Google/Gemini 2.5 Pro",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "audio",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2025-06-17"
-      },
-      "configuredModelId": "ab8d0204-24ff-4698-97ca-d7ca0cc7eb5a",
-      "configuredAt": 1789379021885
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "google/gemini-2.5-pro-preview-tts",
-        "displayName": "Google/Gemini 2.5 Pro Preview TTS"
-      },
-      "configuredModelId": "f440d068-f29a-4e5d-a349-201fa1332e7e",
       "configuredAt": 1789379021885
     },
     {
@@ -592,53 +489,10 @@
     {
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
       "info": {
-        "id": "google/gemini-3.1-flash-lite",
-        "displayName": "Google/Gemini 3.1 Flash Lite",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "audio",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2026-05-07",
-        "cost": {
-          "input": 0.25,
-          "output": 1.5,
-          "cacheRead": 0.025,
-          "cacheWrite": 0.083333
-        }
-      },
-      "configuredModelId": "75f32415-fe85-4664-ae01-8414e923c020",
-      "configuredAt": 1789379021885
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
         "id": "google/gemini-3.1-flash-live-preview",
         "displayName": "Google/Gemini 3.1 Flash Live Preview"
       },
       "configuredModelId": "1e31d904-7482-4f6f-b576-be4c9b8271ff",
-      "configuredAt": 1789379021885
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "google/gemini-3.1-flash-tts-preview",
-        "displayName": "Google/Gemini 3.1 Flash TTS Preview"
-      },
-      "configuredModelId": "c7536ba9-0b6d-454d-820b-8dd7a0d0b55a",
       "configuredAt": 1789379021885
     },
     {
@@ -707,40 +561,6 @@
         }
       },
       "configuredModelId": "3f155e15-d10f-42cd-98bf-c63ab268cc80",
-      "configuredAt": 1789379021886
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "google/gemini-3.5-flash",
-        "displayName": "Google/Gemini 3.5 Flash",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "audio",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2026-05-19",
-        "cost": {
-          "input": 1.5,
-          "output": 9,
-          "cacheRead": 0.15,
-          "cacheWrite": 0.083333
-        }
-      },
-      "configuredModelId": "5eb3c69e-5f73-48ce-8587-f620be92c654",
       "configuredAt": 1789379021886
     },
     {
@@ -823,40 +643,6 @@
     {
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
       "info": {
-        "id": "google/gemini-3.7-flash",
-        "displayName": "Google/Gemini 3.7 Flash",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "audio",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2026-08-13",
-        "cost": {
-          "input": 0.75,
-          "output": 3.75,
-          "cacheRead": 0.075,
-          "cacheWrite": 0.041667
-        }
-      },
-      "configuredModelId": "30a1403b-cac5-4c90-91dc-533d1d0d3b88",
-      "configuredAt": 1789379021886
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
         "id": "google/gemini-3.8-flash",
         "displayName": "Google/Gemini 3.8 Flash",
         "modalities": {
@@ -886,35 +672,6 @@
         }
       },
       "configuredModelId": "e7d36a43-3ed0-45de-b666-61914bedede4",
-      "configuredAt": 1789379021886
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "google/gemini-embedding-001",
-        "displayName": "Google/Gemini Embedding 001",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 2048,
-          "output": 4096
-        },
-        "reasoning": false,
-        "toolCall": false,
-        "isEmbedding": true,
-        "releaseDate": "2025-05-20",
-        "cost": {
-          "input": 0.15,
-          "output": 0
-        }
-      },
-      "configuredModelId": "f3f92c14-a57d-48ee-abd1-8e19d0807662",
       "configuredAt": 1789379021886
     },
     {
@@ -1007,36 +764,6 @@
         }
       },
       "configuredModelId": "94e630bf-22ca-4b4f-b22e-61411e30a8b0",
-      "configuredAt": 1789379021887
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "google/gemini-omni-flash-preview",
-        "displayName": "Google/Gemini Omni Flash Preview",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1000000,
-          "output": 57920
-        },
-        "reasoning": true,
-        "toolCall": false,
-        "releaseDate": "2026-06-30",
-        "cost": {
-          "input": 1.5,
-          "output": 9
-        }
-      },
-      "configuredModelId": "2ecdfe17-2a5f-47af-92b7-7b5e96f19d28",
       "configuredAt": 1789379021887
     },
     {
@@ -1161,36 +888,6 @@
     {
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
       "info": {
-        "id": "google/gemini-3.1-flash-image",
-        "displayName": "Google/Nano Banana 2",
-        "modalities": {
-          "input": [
-            "image",
-            "text"
-          ],
-          "output": [
-            "text",
-            "image"
-          ]
-        },
-        "limits": {
-          "context": 65536,
-          "output": 32768
-        },
-        "reasoning": true,
-        "toolCall": false,
-        "releaseDate": "2026-05-28",
-        "cost": {
-          "input": 0.5,
-          "output": 3
-        }
-      },
-      "configuredModelId": "459b0959-9676-4e2e-860a-01d6b8992e29",
-      "configuredAt": 1789379021887
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
         "id": "google/gemini-3.1-flash-lite-image",
         "displayName": "Google/Nano Banana 2 Lite",
         "modalities": {
@@ -1273,30 +970,10 @@
       "info": {
         "id": "default",
         "displayName": "Default (recommended)",
-        "description": "Opus 5 with 1M context · Best for everyday, complex tasks"
+        "description": "Sonnet 5 · Efficient for routine tasks"
       },
       "configuredModelId": "c28fa9d1-8f1a-42a4-bd2d-b1706add9f85",
       "configuredAt": 1789379718779
-    },
-    {
-      "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
-      "info": {
-        "id": "opus[1m]",
-        "displayName": "Opus (1M context)",
-        "description": "Opus 5 with 1M context · Best for everyday, complex tasks"
-      },
-      "configuredModelId": "8d2d413b-568e-473d-8326-9242c3a464c5",
-      "configuredAt": 1789379718780
-    },
-    {
-      "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
-      "info": {
-        "id": "claude-fable-5-1[1m]",
-        "displayName": "Fable",
-        "description": "Fable 5.1 · Most capable for your hardest and longest-running tasks"
-      },
-      "configuredModelId": "d0ff1bec-5f7a-4bba-ab9b-503d165bffb8",
-      "configuredAt": 1789379718780
     },
     {
       "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
@@ -1424,35 +1101,179 @@
     {
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
       "info": {
-        "id": "opencode/glm-5.3-flash-free",
-        "displayName": "OpenCode/GLM-5.3-Flash Free"
-      },
-      "configuredModelId": "a961d686-dc62-4be1-ba66-209defd74f59",
-      "configuredAt": 1793066522589
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
         "id": "opencode/nemotron-3.5-super-vl-free",
         "displayName": "OpenCode/Nemotron 3.5 Super VL Free"
       },
       "configuredModelId": "77fd0151-208c-4dc5-93ee-6a3c8037d96c",
       "configuredAt": 1793066522589
+    },
+    {
+      "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
+      "info": {
+        "id": "opus",
+        "displayName": "Opus",
+        "description": "Opus 5 · Best for everyday, complex tasks · ~2× usage vs Sonnet"
+      },
+      "configuredModelId": "eaed5db5-dd07-4a7d-b496-8340ea17e789",
+      "configuredAt": 1795156397798
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "google/gemini-4-carbon",
+        "displayName": "Google/Gemini 4 Carbon",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-10",
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cacheRead": 0.1
+        }
+      },
+      "configuredModelId": "1eb1cd07-f085-4d48-9eed-369d897a5ba2",
+      "configuredAt": 1795156397951
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "google/gemini-4-hydrogen",
+        "displayName": "Google/Gemini 4 Hydrogen",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-12",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.075
+        }
+      },
+      "configuredModelId": "32ee3be2-7edf-4142-841e-1d8afcb82d76",
+      "configuredAt": 1795156397952
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "opencode/iceman-free",
+        "displayName": "OpenCode/Iceman Free"
+      },
+      "configuredModelId": "025b4dba-dca3-4b80-b20f-82440bb31399",
+      "configuredAt": 1795156397953
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "google/gemini-4-neon",
+        "displayName": "Google/Gemini 4 Neon",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-11-18",
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cacheRead": 0.15,
+          "cacheWrite": 0.083333
+        }
+      },
+      "configuredModelId": "471436d6-9489-4cb2-8962-393077386226",
+      "configuredAt": 1795156399752
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "opencode/hy4-flash-free",
+        "displayName": "OpenCode/Hy4 flash Free"
+      },
+      "configuredModelId": "05ae1bd4-344f-49c9-a068-d41d54268b85",
+      "configuredAt": 1795156399753
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "opencode/tidepool-alpha-free",
+        "displayName": "OpenCode/Tidepool Alpha Free"
+      },
+      "configuredModelId": "1357c968-89ad-4788-9685-4b0938fe97c3",
+      "configuredAt": 1795156399753
+    },
+    {
+      "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
+      "info": {
+        "id": "claude-fable-5-2[1m]",
+        "displayName": "Fable",
+        "description": "Fable 5.2 · Most capable for your hardest and longest-running tasks"
+      },
+      "configuredModelId": "f85bcba1-8c79-478c-aa68-15d13e1af83a",
+      "configuredAt": 1795870997568
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "opencode/seaglass-alpha-free",
+        "displayName": "OpenCode/Seaglass Alpha Free"
+      },
+      "configuredModelId": "930ebf93-4478-4285-ae71-d49daeba9190",
+      "configuredAt": 1795870999508
     }
   ],
   "backends": {
     "opencode": {
       "enabledModels": [
         "01e6549a-a5dc-4113-923b-ceee5d8c7c07",
-        "1b6a342a-af21-40b0-9df5-3e15af08d24d",
-        "9fe5526a-10d2-436b-82f9-1d4f781059e7"
+        "1b6a342a-af21-40b0-9df5-3e15af08d24d"
       ]
     },
     "claude": {
       "enabledModels": [
         "c28fa9d1-8f1a-42a4-bd2d-b1706add9f85",
-        "8d2d413b-568e-473d-8326-9242c3a464c5",
-        "d0ff1bec-5f7a-4bba-ab9b-503d165bffb8",
         "d5bae802-0764-41fa-97f8-d503477d7cf9",
         "60e09802-996f-4ec1-8ed6-bea570373192"
       ]
