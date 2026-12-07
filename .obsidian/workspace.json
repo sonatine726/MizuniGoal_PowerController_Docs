@@ -264,6 +264,12 @@
   },
   "active": "b024fd653bdb71cc",
   "lastOpenFiles": [
+    "新規 テキスト ドキュメント.txt",
+    "HarnessSample_4pin_and_14pin_for_specifications_without_gnss.svg.xml",
+    "Harness model.md",
+    "Harness.md",
+    "2026-11-30.md",
+    "HarnessSample_4pin_and_14pin.svg",
     "HarnessSpecifications/MZG-RH-01_06_harness_specs_revA.pdf",
     "HarnessSpecifications/MZG-RH-01_motor_center_4p.drawio",
     "HarnessSpecifications/MZG-RH-03_front_motor.drawio",
@@ -273,13 +279,9 @@
     "HarnessSpecifications/MZG-RH-06_rear_signal.drawio",
     "HarnessSpecifications",
     "新しいフォルダー",
-    "HarnessSample_4pin_and_14pin_for_specifications.svg.xml",
     "HarnessSample_4pin_and_14pin__length_research.svg",
-    "HarnessSample_4pin_and_14pin.svg",
     "HarnessModel.svg",
-    "Harness model.md",
     "2026-11-25.md",
-    "~$MizuniGoal_PowerController_v3_0_0_試験記録シート_rev53.xlsx",
     "2026-11-24.md",
     "2026-11-23.md",
     "Workspace.md",
@@ -289,7 +291,6 @@
     "電源基板v3.0へのファームウェアの書き込み方法.md",
     "MizuniGoal_PowerController.md",
     "書き込み治具_接点レイアウト.png",
-    "Harness.md",
     "HarnessSample_4pin_and_14pin____length_research.svg",
     "HarnessSample_4pin_and_14pin - コピー.svg",
     "2026-09-14.md",
@@ -309,7 +310,6 @@
     "copilot/skills/obsidian-bases/references/EXAMPLES.md",
     "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
     "copilot/skills/obsidian-markdown/SKILL.md",
-    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
-    "copilot/skills/obsidian-markdown/references/EMBEDS.md"
+    "copilot/skills/obsidian-markdown/references/PROPERTIES.md"
   ]
 }

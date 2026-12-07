@@ -318,7 +318,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": null,
-  "lastShownStartupVersion": "4.1.0",
+  "lastShownStartupVersion": "4.1.1",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -1007,39 +1007,6 @@
     {
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
       "info": {
-        "id": "google/gemini-4-argon",
-        "displayName": "Google/Gemini 4 Argon",
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "audio",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        },
-        "limits": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "reasoning": true,
-        "toolCall": true,
-        "releaseDate": "2026-10-13",
-        "cost": {
-          "input": 2,
-          "output": 10,
-          "cacheRead": 0.1
-        }
-      },
-      "configuredModelId": "2433bbda-a5b1-4c30-9e24-b995a9a84a88",
-      "configuredAt": 1793066522587
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
         "id": "google/gemini-pro-latest",
         "displayName": "Google/Gemini Pro Latest",
         "modalities": {
@@ -1069,15 +1036,6 @@
         }
       },
       "configuredModelId": "072a68ca-777c-4598-a2ca-8dfdad81b7b0",
-      "configuredAt": 1793066522588
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "opencode/beam-free",
-        "displayName": "OpenCode/Beam Free"
-      },
-      "configuredModelId": "7faa1c49-ff4f-44ac-a6c8-7074279b1e3b",
       "configuredAt": 1793066522588
     },
     {
@@ -1245,16 +1203,6 @@
       "configuredAt": 1795156399753
     },
     {
-      "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
-      "info": {
-        "id": "claude-fable-5-2[1m]",
-        "displayName": "Fable",
-        "description": "Fable 5.2 · Most capable for your hardest and longest-running tasks"
-      },
-      "configuredModelId": "f85bcba1-8c79-478c-aa68-15d13e1af83a",
-      "configuredAt": 1795870997568
-    },
-    {
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
       "info": {
         "id": "opencode/seaglass-alpha-free",
@@ -1262,6 +1210,34 @@
       },
       "configuredModelId": "930ebf93-4478-4285-ae71-d49daeba9190",
       "configuredAt": 1795870999508
+    },
+    {
+      "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
+      "info": {
+        "id": "claude-fable-5-1[1m]",
+        "displayName": "Fable",
+        "description": "Fable 5.1 · Most capable for your hardest and longest-running tasks · Requires usage credits"
+      },
+      "configuredModelId": "87309f29-cfbf-4e9c-9005-d2c76e953a40",
+      "configuredAt": 1796034305480
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "opencode/subq-savant-1.4-free",
+        "displayName": "OpenCode/SubQ Savant 1.4 Free"
+      },
+      "configuredModelId": "3d17b918-c81f-4ccd-a5e8-c10fed845bb1",
+      "configuredAt": 1796586642561
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "opencode/tinsel-alpha-free",
+        "displayName": "OpenCode/Tinsel Alpha Free"
+      },
+      "configuredModelId": "24ea950f-cf21-4284-9856-3c730c8f3343",
+      "configuredAt": 1796586642562
     }
   ],
   "backends": {
