@@ -318,7 +318,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": null,
-  "lastShownStartupVersion": "4.1.1",
+  "lastShownStartupVersion": "4.1.2",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -970,7 +970,7 @@
       "info": {
         "id": "default",
         "displayName": "Default (recommended)",
-        "description": "Sonnet 5 · Efficient for routine tasks"
+        "description": "Use the default model (currently Opus 5 (1M context)) · $5/$25 per Mtok"
       },
       "configuredModelId": "c28fa9d1-8f1a-42a4-bd2d-b1706add9f85",
       "configuredAt": 1789379718779
@@ -980,7 +980,7 @@
       "info": {
         "id": "sonnet",
         "displayName": "Sonnet",
-        "description": "Sonnet 5 · Efficient for routine tasks"
+        "description": "Sonnet 5 · Efficient for routine tasks · $2/$10 per Mtok"
       },
       "configuredModelId": "d5bae802-0764-41fa-97f8-d503477d7cf9",
       "configuredAt": 1789379718780
@@ -990,7 +990,7 @@
       "info": {
         "id": "haiku",
         "displayName": "Haiku",
-        "description": "Haiku 4.5 · Fastest for quick answers"
+        "description": "Haiku 4.5 · Fastest for quick answers · $1/$5 per Mtok"
       },
       "configuredModelId": "60e09802-996f-4ec1-8ed6-bea570373192",
       "configuredAt": 1789379718781
@@ -1050,30 +1050,11 @@
     {
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
       "info": {
-        "id": "opencode/flint-40b-free",
-        "displayName": "OpenCode/Flint 40B Free"
-      },
-      "configuredModelId": "af6a96bc-9b18-416a-81e0-3e3a8b83a34d",
-      "configuredAt": 1793066522588
-    },
-    {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
         "id": "opencode/nemotron-3.5-super-vl-free",
         "displayName": "OpenCode/Nemotron 3.5 Super VL Free"
       },
       "configuredModelId": "77fd0151-208c-4dc5-93ee-6a3c8037d96c",
       "configuredAt": 1793066522589
-    },
-    {
-      "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
-      "info": {
-        "id": "opus",
-        "displayName": "Opus",
-        "description": "Opus 5 · Best for everyday, complex tasks · ~2× usage vs Sonnet"
-      },
-      "configuredModelId": "eaed5db5-dd07-4a7d-b496-8340ea17e789",
-      "configuredAt": 1795156397798
     },
     {
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
@@ -1203,20 +1184,11 @@
       "configuredAt": 1795156399753
     },
     {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "opencode/seaglass-alpha-free",
-        "displayName": "OpenCode/Seaglass Alpha Free"
-      },
-      "configuredModelId": "930ebf93-4478-4285-ae71-d49daeba9190",
-      "configuredAt": 1795870999508
-    },
-    {
       "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
       "info": {
         "id": "claude-fable-5-1[1m]",
         "displayName": "Fable",
-        "description": "Fable 5.1 · Most capable for your hardest and longest-running tasks · Requires usage credits"
+        "description": "Fable 5.1 · Most capable for your hardest and longest-running tasks"
       },
       "configuredModelId": "87309f29-cfbf-4e9c-9005-d2c76e953a40",
       "configuredAt": 1796034305480
@@ -1231,13 +1203,32 @@
       "configuredAt": 1796586642561
     },
     {
+      "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
+      "info": {
+        "id": "opus[1m]",
+        "displayName": "Opus (1M context)",
+        "description": "Opus 5 with 1M context · Best for everyday, complex tasks · $5/$25 per Mtok"
+      },
+      "configuredModelId": "a7d5ddf6-d9c7-43c9-b7f1-a546b3a20103",
+      "configuredAt": 1796963633259
+    },
+    {
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
       "info": {
-        "id": "opencode/tinsel-alpha-free",
-        "displayName": "OpenCode/Tinsel Alpha Free"
+        "id": "opencode/flint-v1.1-free",
+        "displayName": "OpenCode/Flint 1.1 Free"
       },
-      "configuredModelId": "24ea950f-cf21-4284-9856-3c730c8f3343",
-      "configuredAt": 1796586642562
+      "configuredModelId": "c28da226-d464-4e91-a6fe-c440e44b47a4",
+      "configuredAt": 1796963634359
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "opencode/muse-ember-1.1-free",
+        "displayName": "OpenCode/Muse Ember 1.1 Free"
+      },
+      "configuredModelId": "d121fedd-2b3d-4edc-aa3d-e96486490f9b",
+      "configuredAt": 1796963634359
     }
   ],
   "backends": {
