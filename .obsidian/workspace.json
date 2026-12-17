@@ -11,12 +11,14 @@
             "id": "f2421a5b3c83f72d",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "HarnessSample_4pin_and_14pin.svg"
+                "file": "JLCPCBへの量産依頼作業.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "HarnessSample_4pin_and_14pin"
+              "icon": "lucide-file",
+              "title": "JLCPCBへの量産依頼作業"
             }
           },
           {
@@ -37,16 +39,17 @@
             "id": "4aba5be70acb6f72",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "HarnessSample_4pin_and_14pin_for_specifications.svg"
+                "file": "電源基板v3.0へのファームウェアの書き込み方法.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "HarnessSample_4pin_and_14pin_for_specifications"
+              "icon": "lucide-file",
+              "title": "電源基板v3.0へのファームウェアの書き込み方法"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -221,7 +224,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "HarnessSample_4pin_and_14pin_for_specifications.svg"
+                "file": "JLCPCBへの量産依頼作業.md"
               },
               "icon": "lucide-info",
               "title": "ファイルプロパティ"
@@ -248,39 +251,39 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "4aba5be70acb6f72",
+  "active": "f2421a5b3c83f72d",
   "lastOpenFiles": [
-    "HarnessSample_4pin_and_14pin__v2_2.svg.xml",
     "HarnessSample_4pin_and_14pin__v2.svg.xml",
-    "HarnessSample_4pin_and_14pin_for_specifications.svg - コピー.xml",
-    "Harness.md",
+    "HarnessSample_4pin_and_14pin__v1__2.svg.xml",
+    "MizuniGoal Power Controller v3.0.0 — JLCPCB Function Test Request__v3.docx",
+    "MizuniGoal Power Controller v3.0.0 — JLCPCB Function Test Request.docx",
+    "~$zuniGoal Power Controller v3.0.0 — JLCPCB Function Test Request__v3.docx",
+    "README.txt",
+    "MizuniGoal Power Controller v3.0.0 — JLCPCB Function Test Request__v2.docx",
+    "Test Commands.md",
+    "HarnessSample_4pin_and_14pin.svg",
+    "MizuniGoal_PowerController.md",
+    "電源基板v3.0へのファームウェアの書き込み方法.md",
+    "~$zuniGoal Power Controller v3.0.0 — JLCPCB Function Test Request__v2.docx",
+    "MizuniGoal Power Controller v3.0.0 — JLCPCB Function Test Request_1.docx",
     "~$zuniGoal Power Controller v3.0.0 — JLCPCB Function Test Request__v1.docx",
     "MizuniGoal Power Controller v3.0.0 — JLCPCB Function Test Request__v1.docx",
-    "MizuniGoal Power Controller v3.0.0 — JLCPCB Function Test Request_v1.docx",
-    "~$zuniGoal Power Controller v3.0.0 — JLCPCB Function Test Request.docx",
-    "~$zuniGoal_Power_Controller_v3.0.0_保護機能仕様.docx",
-    "MizuniGoal_Power_Controller_v3.0.0_保護機能仕様.docx",
-    "mizunigoal_pc_fw_v0.2.0-selftest.zip",
-    "MizuniGoal_PowerController_v3_0_0_試験記録シート_rev78.xlsx",
+    "JLCPCBへの量産依頼作業.md",
+    "無題のファイル 2.md",
+    "無題のファイル 1.md",
+    "Memo.md",
+    "HarnessSample_4pin_and_14pin_for_specifications.svg",
+    "Harness.md",
     "mizunigoal_pc_fw_v0.2.0-selftest/mizunigoal_pc_fw_v0.2.0-selftest_src/tools/PRODUCTION_TEST.md",
     "mizunigoal_pc_fw_v0.2.0-selftest/mizunigoal_pc_fw_v0.2.0-selftest_src/README.md",
     "mizunigoal_pc_fw_v0.2.0-selftest/mizunigoal_pc_fw_v0.2.0-selftest_src/CHANGELOG.md",
     "revD_check.png",
     "Harness model.md",
     "HarnessModel.svg",
-    "HarnessSample_4pin_and_14pin.svg",
     "HarnessSample_4pin_and_14pin__length_research.svg",
-    "HarnessSample_4pin_and_14pin_for_specifications.svg",
     "HarnessSample_4pin_and_14pin_for_specifications_without_gnss.svg",
     "HarnessSample_20pin.svg",
-    "Memo.md",
-    "MizuniGoal_PowerController.md",
-    "Test Commands.md",
     "Workspace.md",
-    "電源基板v3.0へのファームウェアの書き込み方法.md",
-    "無題のファイル 2.md",
-    "無題のファイル 1.md",
-    "無題のファイル.md",
     "HarnessSample_4pin_and_14pin_for_specifications.svg.svg",
     "HarnessSample_4pin_and_14pin_for_specifications_without_gnss.svg.svg",
     "2026-11-30.md",
