@@ -318,7 +318,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": null,
-  "lastShownStartupVersion": "4.1.2",
+  "lastShownStartupVersion": "4.2.0",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -1042,7 +1042,7 @@
       "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
       "info": {
         "id": "opencode/deepseek-v4.1-flash-free",
-        "displayName": "OpenCode/DeepSeek V4.1 Flash Free"
+        "displayName": "OpenCode/DeepSeek V4.1 Flash 1214 Free"
       },
       "configuredModelId": "45a9fc75-74f9-412e-b53a-fa58eb7b5b28",
       "configuredAt": 1793066522588
@@ -1175,15 +1175,6 @@
       "configuredAt": 1795156399753
     },
     {
-      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
-      "info": {
-        "id": "opencode/tidepool-alpha-free",
-        "displayName": "OpenCode/Tidepool Alpha Free"
-      },
-      "configuredModelId": "1357c968-89ad-4788-9685-4b0938fe97c3",
-      "configuredAt": 1795156399753
-    },
-    {
       "providerId": "ad906d5f-39bd-4074-9dea-19ca18f1ec8e",
       "info": {
         "id": "claude-fable-5-1[1m]",
@@ -1229,6 +1220,128 @@
       },
       "configuredModelId": "d121fedd-2b3d-4edc-aa3d-e96486490f9b",
       "configuredAt": 1796963634359
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "google/gemini-2.5-flash-preview-tts",
+        "displayName": "Google/Gemini 2.5 Flash Preview TTS"
+      },
+      "configuredModelId": "62e7f923-37d0-48d3-a921-32ff9e855d1a",
+      "configuredAt": 1797827725026
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "google/gemini-2.5-pro-preview-tts",
+        "displayName": "Google/Gemini 2.5 Pro Preview TTS"
+      },
+      "configuredModelId": "2b308f29-9eb3-414d-b44e-c67fd80f0bff",
+      "configuredAt": 1797827725026
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "google/gemini-3.1-flash-lite",
+        "displayName": "Google/Gemini 3.1 Flash Lite",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1000000,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-05-07",
+        "cost": {
+          "input": 0.25,
+          "output": 1.5,
+          "cacheRead": 0.03
+        }
+      },
+      "configuredModelId": "006d7ecc-b518-4353-a473-ef87122efc0d",
+      "configuredAt": 1797827725027
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "google/gemini-3.1-flash-tts-preview",
+        "displayName": "Google/Gemini 3.1 Flash TTS Preview"
+      },
+      "configuredModelId": "9d71395f-74a9-4410-b1b9-4799ab7fb981",
+      "configuredAt": 1797827725027
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "google/gemini-embedding-001",
+        "displayName": "Google/Gemini Embedding 001",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 2048,
+          "output": 4096
+        },
+        "reasoning": false,
+        "toolCall": false,
+        "isEmbedding": true,
+        "releaseDate": "2025-07-14",
+        "cost": {
+          "input": 0.15,
+          "output": 0
+        }
+      },
+      "configuredModelId": "f6acc21e-bb01-4f45-b086-ade8bf3a3789",
+      "configuredAt": 1797827725027
+    },
+    {
+      "providerId": "2f7268ee-6447-473b-9ba4-954bed287fa3",
+      "info": {
+        "id": "google/gemini-helium",
+        "displayName": "Google/Gemini Helium",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "reasoning": true,
+        "toolCall": true,
+        "releaseDate": "2026-12-18",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cacheRead": 0.075
+        }
+      },
+      "configuredModelId": "049c8e17-af37-43f1-a3e8-03ae42be8bc0",
+      "configuredAt": 1797827725027
     }
   ],
   "backends": {
